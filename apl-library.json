@@ -1,20 +1,20 @@
 {
-  "name": "boto3_dataclass_repostspace",
-  "package": "boto3_dataclass_repostspace",
-  "version": "1.0.0",
-  "title": "مكتبة boto3_dataclass_repostspace للغة APL",
-  "description": "مكتبة boto3_dataclass_repostspace للغة APL. كلمات عربية للغة APL تلف حزمة boto3_dataclass_repostspace.",
-  "entry": "boto3_dataclass_repostspace_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "boto3_dataclass_repostspace"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "boto3_dataclass_repostspace"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-boto3_dataclass_repostspace"
+ "name": "boto3_dataclass_repostspace",
+ "package": "boto3_dataclass_repostspace",
+ "version": "1.0.0",
+ "title": "مكتبة boto3_dataclass_repostspace للغة APL",
+ "description": "موديلات dataclass لخدمة repostspace في boto3 بأسماء عربية: مخرجات إنشاء القنوات ومعرّفاتها.",
+ "entry": "boto3_dataclass_repostspace_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "boto3_dataclass_repostspace"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "boto3_dataclass_repostspace"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-boto3_dataclass_repostspace"
 }
