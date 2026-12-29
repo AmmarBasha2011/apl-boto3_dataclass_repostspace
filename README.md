@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة boto3_dataclass_repostspace للغة APL
 
 مكتبة boto3_dataclass_repostspace للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `boto3_dataclass_repostspace`.
